@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="exam1" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Exam 1</title>
+  <introduction>
+    <p>
+      <alert>Instructions:</alert> Provide complete solutions for the exam questions below. A complete solution will typically include all mathematical steps and accompanying narrative explaining your process. Be sure to annotate your circuit diagram as needed to define currents and other variables.
+    </p>
+  </introduction>
+
+  <sidebyside widths="60% 40%" valign="top">
+    <exercise>
+      <statement>
+        <p>
+          <alert>Use the branch method for this problem.</alert>
+        </p> 
+        <ol>
+          <li>
+            <p>
+              (10 points) Develop a system of equations that would allow you to solve for the unknown currents. Use the two simplest loops when applying Kirchhoff's voltage law (loop law).
+            </p>
+          </li>
+          <li>
+            <p>
+              (10 points) Express this system of equations as a single matrix equation of the form <m>\vect{A}\vect{x}=\vect{v}</m>.
+            </p>
+          </li>
+        </ol>
+      </statement>
+    </exercise>
+    <figure>
+      <image width="40%">
+      <latex-image>
+          <xi:include parse="text" href="figures/fig-exam1-circuit2.tex" />
+      </latex-image>
+      </image>
+    </figure>
+  </sidebyside>  
+
+</worksheet>

@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="ai-policy" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title> Generative AI Policy <fn>(adapted from Professor Suzanne Thuecks)</fn></title>
+    <shorttitle>AI Policy</shorttitle>
+
+    <p>
+        <alert>Using AI to complete an assignment as if it were your own work is NEVER an acceptable use in any college course.  </alert>
+    </p>
+    <p>
+        The use of AI tools is a complex and evolving topic. AI tools (including LLMs) have the potential to be useful tools that can help to organize or edit drafts of written documents, break big tasks down into smaller parts, or assist with other administrative tasks. While these tools have great potential, they generate terrible, bland, or completely false outputs when not used properly. There are also serious ethical and environmental impacts associated with AI use that society continues to wrestle with. Most importantly (at least, in the context of your education), improper use of AI will directly interfere with your learning and short-circuit your development of skills and knowledge that will be critical in future courses and necessary for success in your future career. Your instructor will be happy to discuss effective strategies for AI use with you throughout the semester. 
+    </p>
+    
+    <p>
+    <em>Examples of <alert>acceptable</alert> AI uses in this course:</em>
+    <ul>
+        <li>
+            <p>
+                Summarizing/reorganizing your own ideas
+            </p>
+        </li>
+        <li>
+            <p>
+                Following a format/reformatting
+            </p>
+        </li>
+        <li>
+            <p>
+                Checking for grammar/spelling
+            </p>
+        </li>
+        <li>
+            <p>
+                Generating lists for common tasks
+            </p>
+        </li>
+        <li>
+            <p>
+                Providing a problem-solving approach for a specific type of problem. (Prompt example: “Provide steps for analyzing circuits using mesh method”)
+            </p>
+        </li>
+        <li>
+            <p>
+                Finding an appropriate Python function to achieve some specific task. (Prompt example: “How do I create histograms in Python?”)
+            </p>
+        </li>
+    </ul>
+</p>
+<p>
+    <em>Examples of <alert>unacceptable</alert> AI uses in this course:</em>
+    <ul>
+        <li>
+            <p>
+                Summarizing someone else’s ideas
+            </p>
+        </li>
+        <li>
+            <p>
+                Locating or generating references
+            </p>
+        </li>
+        <li>
+            <p>
+                Answering a direct question correctly 
+            </p>
+        </li>
+        <li>
+            <p>
+                Generating its own ideas and academic writing 
+            </p>
+        </li>
+        <li>
+            <p>
+                Providing a worked solution for a homework problem. (Prompt example: “Solve for all unknown voltages and currents in the pictured circuit”)
+            </p>
+        </li>
+        <li>
+            <p>
+                Writing code to perform data analysis. (Prompt example: “Write a python code that will import data from Excel, plot the results in a scatter plot, and perform a linear fit to the data.”)
+            </p>
+        </li>
+    </ul>
+</p>
+
+<paragraphs>
+    <title><line>Warnings about AI</line><line>(thanks to Prof. Rachel Durso for the second paragraph below)</line></title>
+
+    <p>
+        <alert>AI should NOT be used as a search engine. Beware of the AI-generated summaries at the top of your Google or other search engine results as well! </alert> Generative AI is a fancy autocomplete tool. It gives you the most commonly used string of words in its answer, not necessarily the right one. It has no fact-checker.
+    </p>
+    <p>
+        Students should be aware that many AI writing programs include significant bias based on the training sets of documents used for the machine. These programs also regularly fabricate facts, figures, statistics, and citations. Citing sources that do not exist violates the Washington College Honor Code. <alert>You should not trust any information produced by an AI program without independent verification from primary sources.</alert>
+    </p>
+    <p>
+        AI is also not environmentally friendly. The computing power needed to run generative AI consumes massive amounts of water and electricity and can contaminate nearby water sources. In addition, some generative AIs/LLMs have been trained on texts and other creative works without the permission of the author(s). This raises serious ethical issues related to ownership, attribution, and compensation, or lack thereof. Compounding this issue, any work or data that you submit to AI in prompts is likely being used to further train the AI. This may result in the AI using your words or data when giving output to other users, opening you up to plagiarism accusations or risking the release of private or confidential ideas/information/data to other AI users. Submit your writing and data at your own risk.
+    </p>
+</paragraphs>
+
+<paragraphs>
+    <title>Citing Generative AI</title>
+
+    <p>
+        With any writing (including homework solutions, lab notebooks, and data analysis), you are required to cite all your sources and <alert>generative AI tools are no different</alert>.  For ANY USE of generative AI, you must include a citation at the end of your document (after the text, before the bibliography).  For embedded programs/tools such as Google Doc spell check or grammar suggestions, a citation is not required. There is not currently an ‘accepted’ format for citing AI use (and the programs like Zotero that we provide you don’t have any good options either), so for this class, the citation must have these three things:
+        <ol>
+            <li>
+                <p>
+                    The AI tool you used and version if applicable (like ChatGPT 4, or Google Gemini)
+                </p>
+            </li>
+            <li>
+                <p>
+                    The specific prompt you typed in, WORD FOR WORD (see below for complex prompts)
+                </p>
+            </li>
+            <li>
+                <p>
+                    A link to the original, unedited document that you used as input for the AI tool.  If you are unsure about your AI use/citation, just ask.
+                </p>
+            </li>
+        </ol>
+    </p>
+    <p>
+        Examples of strong citations:
+        <ul>
+            <li>
+                <p>
+                    AI was used to edit this document.  ChatGPT 3.1 was given the prompt ‘Update the style and grammar of the attached introduction to match a life sciences journal article’.  Original document is linked here. [Provide attachment]  
+                </p>
+            </li>
+            <li>
+                <p>
+                    A previous version was placed into ChatGPT 4 with the prompt “proofread this scientific paper introduction”  
+                </p>
+            </li>
+        </ul>
+        Examples of insufficient citations:
+        <ul>
+            <li>
+                <p>
+                    AI was told to edit this document for style and to match the suggested format.
+                </p>
+            </li>
+            <li>
+                <p>
+                    ChatGPT was used to help fix any grammatical errors.
+                </p>
+            </li>
+        </ul>
+    </p>
+    
+</paragraphs>
+
+<paragraphs>
+    <title>Complex Prompt Citation</title>
+    
+    <p>
+        If you are skilled at prompting and use a highly complex or multi-part prompt, please copy and paste the ENTIRE PROMPT WITH RESPONSES onto a Google Doc or shared Word document and link it in your citation as follows:
+        <blockquote>
+            <p>
+                ChatGPT 4 was used for copyediting and document suggestions.  Prompt and response history is here.[Provide attachment]
+            </p>
+        </blockquote>
+    </p>
+</paragraphs>
+
+<paragraphs>
+    <title>Final Note</title>
+    <p>
+        This information is specific to this class and does not necessarily transfer to other classes, so make sure to check with each professor for their AI policies!
+    </p>
+    
+</paragraphs>
+
+</section>

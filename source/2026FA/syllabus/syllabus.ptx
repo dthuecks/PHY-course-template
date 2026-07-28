@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<section xml:id="syllabus" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>PHY 111: General Physics I (2026FA)</title>
+  <shorttitle>Syllabus</shorttitle>
+  
+  <!-- Use paragraphs to break apart subsections -->
+  <subsection>
+    <title>Course information</title>
+        
+    <p>
+      <dl> <!-- use a description list (dl) for short items -->
+        <li>
+          <title>Instructor</title>
+          <p>
+            Prof. Derek Thuecks
+          </p>
+          <p>
+            Dunning N204
+          </p>
+          <p>
+            <url href="mailto:prof.lastname@example.edu">dthuecks2@washcoll.edu</url>
+          </p>
+        </li>
+
+        <li>
+          <title>Drop-in Hours</title>
+          <p>
+            By appointment.
+          </p>
+        </li>
+
+        <li>
+          <title>Class meets</title>
+          <p>
+            12:30-1:20PM MWF, Dunning N210
+          </p>
+        </li>
+
+        <li>
+          <title>Lab meets</title>
+          <p>
+            1:00-3:45PM Tuesday, Dunning N207
+          </p>
+        </li>
+
+        <li>
+          <title>Course Description</title>
+          <p>
+            The study of electronics as it is used in the physical sciences. Theory, operation and applications of R-L-C electrical circuits, diodes, transistors, operational amplifiers, timers, analog, digital, mixed-signal and microprocessor circuits. The course comprises a combination of lecture and laboratory components.
+          </p>
+        </li>
+
+        <li>
+          <title>Prerequisite</title>
+          <p>
+             PHY 211 and MAT 310
+          </p>
+        </li>
+
+        <li>
+          <title>Textbook and course materials</title>
+          <p>
+            <pubtitle>Electronics: A Guide for Physicists</pubtitle>
+            by Derek Thuecks
+            <url href="https://dthuecks.github.io/ElectronicsTextbook/Electronics.html">https://dthuecks.github.io/ElectronicsTextbook/Electronics.html</url>
+          </p>
+        </li>
+        
+        <li>
+          <title>Gradescope course code:</title>
+          <p>
+            Provided in Canvas announcements
+          </p>
+        </li>
+      </dl>
+    </p>
+  </subsection> 
+
+  <subsection>
+    <title>Introduction</title>
+    <p>
+      Electronics is an upper-level lab course in the physics major sequence. We will study the theory, operation, and applications of R-L-C electrical circuits, diodes, transistors, op-amps, timers, analog, digital, mixed-signal, and microprocessor circuits. 
+    </p>
+    <p>
+      This course is designed to teach you the practicalities of working with electronic circuits. We will often skip discussions of how/why electronic components work the way they do and instead focus on the theory and practicalities of actually using these components. 
+    </p>
+  </subsection>
+  
+  <subsection>
+    <title>Learning objectives</title>
+    <p>
+      By the end of this course, students should be able to:
+    </p>
+    <ul>
+      <li>
+        <p>
+          Analyze DC and AC circuits that use passive components        
+        </p>
+      </li>
+      <li>
+        <p>
+          Explain the behavior of diodes and transistors       
+        </p>
+      </li>
+      <li>
+        <p>
+          Predict the response of circuits that use operational amplifiers
+        </p>
+      </li>
+      <li>
+        <p>
+          Understand the behavior of digital circuits
+        </p>
+      </li>
+      <li>
+        <p>
+          Assemble circuits on a prototyping board
+        </p>
+      </li>
+      <li>
+        <p>
+          Use standard scientific equipment such as oscilloscopes and digital multimeters
+        </p>
+      </li>
+      <li>
+        <p>
+          Keep a standard laboratory notebook
+        </p>
+      </li>
+    </ul>
+  </subsection>
+
+  <subsection>
+    <title>Grading distribution</title>
+    <sbsgroup widths="60% 40%">
+      <sidebyside>
+        <p>
+          Homework correctness: 15%
+        </p>
+        <p>
+          Laboratory: 35%
+        </p>
+      </sidebyside>
+      <sidebyside>
+        <p>
+          Homework communication: 10%
+        </p>
+        <p>
+          Exams: 40%
+        </p>
+      </sidebyside>
+    </sbsgroup>
+      
+    
+  </subsection>
+
+  <subsection>
+    <title>Grading scale</title>
+    <md>
+      <mrow>
+        \amp 93\%\le\text{A}\quad
+        \amp 90\% \le \text{A-} &lt; 93\%\quad </mrow>
+      <mrow> 87\% \le \text{B+} &lt; 90\%\quad 
+        \amp 83\% \le \text{B} &lt; 87\%\quad
+        \amp 80\% \le \text{B-} &lt; 83\%\quad </mrow>
+      <mrow> 77\% \le \text{C+} &lt; 80\%\quad 
+        \amp 73\% \le \text{C} &lt; 77\%\quad
+        \amp 70\% \le \text{C-} &lt; 73\%\quad </mrow>
+      <mrow> 67\% \le \text{D+} &lt; 70\%\quad 
+        \amp 63\% \le \text{D} &lt; 67\%\quad
+        \amp 60\% \le \text{D-} &lt; 63\%\quad </mrow>
+      <mrow>  
+        \amp \text{F} &lt; 60\%\quad
+        \amp  </mrow> 
+    </md>
+    <p>
+      By default, I do not round grades. So, an <m>89.9\%</m> is a B+.
+    </p>
+  </subsection>
+
+  <subsection>
+    <title>Credits</title>
+    <p>
+      At Washington College, most courses count for four credits. This means that the courses meet for either four or more hours of in-person instruction or, if the course meets for less than four hours, there is required work outside of class time to satisfy the four-credit system requirements. In this class, our fourth hour is met through student laboratory activities.
+    </p>
+  </subsection>
+
+  <subsection>
+    <title>Lecture and readings</title>
+    <p>
+      Complete the assigned reading before lecture. Lecture is meant to help you work through more troublesome aspects of the course topics, but will not include detailed discussions of basic derivations and ideas. You are responsible for reading the text before you come to class. As you read the text, jot down a few notes and questions to help you remember the basic principles of the chapter. Reread sections that are particularly confusing. Try the exercises scattered through the chapter. Reading in advance will allow you to better understand lecture content and also helps you to identify questions you might want to ask in order to clarify points from the reading or lecture. <alert>You are responsible for all content that is included in assigned readings, regardless of whether it was explicitly discussed in lecture.</alert>
+    </p>
+  </subsection>
+
+  <subsection>
+    <title>Homework problems</title>
+    <p>
+      Much of your real learning takes place when you try to do substantial assigned problems AND learn from your mistakes. Most homework problems will require you to 1) submit answers in Canvas (supported by the myOnlineMath tool) and 2) scan and submit full written solutions to Gradescope. 
+    </p>
+    <p>
+      The myOnlineMath tool in Canvas provides instant feedback regarding correctness of your submitted answers and allows you the opportunity to re-work the problem until you find the correct answers. This feedback allows you to know immediately if you misunderstand a topic and provides an opportunity for you to learn from your mistakes.
+    </p>
+    <p>
+      Full written solutions will be scanned and submitted to Gradescope. In these full solutions, you will be required to show all of your work. These formal written solutions will provide you with practice in communicating scientific ideas to readers and will receive a grade based on these skills (in addition to the ‘correctness’ grade that myOnlineMath provides). Further details and a grading rubric will be provided in a separate document on Canvas.
+    </p>
+  </subsection>
+
+  <subsection>
+    <title>Collaboration on assignments</title>
+    <p>
+      You are encouraged to work and learn together outside of class; however each individual student must complete and submit their own set of solutions. Working together includes discussion of concepts (and clarifying misconceptions), problems, and possible solutions with your peers; <alert>it is NOT looking at another student’s work and trying to “learn” as you copy the solution or paraphrase their wording.</alert> Don’t share your papers; share your thoughts and ideas. Any compromise of academic integrity will be reported to the Honor Board. 
+    </p>
+  </subsection>
+
+  <subsection>
+    <title>AI use and restrictions</title>
+    <p>
+      Using AI to complete an assignment as if it were your own work is NEVER an acceptable use in any college course.
+    </p>
+    <p>
+      The use of AI tools is a complex and evolving topic. AI tools (including LLMs) have the potential to be useful tools that can help to organize or edit drafts of written documents, break big tasks down into smaller parts, or assist with other administrative tasks. While these tools have great potential, they generate terrible, bland, or completely false outputs when not used properly. There are also serious ethical and environmental impacts associated with AI use that society continues to wrestle with. Most importantly (at least, in the context of your education), improper use of AI will directly interfere with your learning and short-circuit your development of skills and knowledge that will be critical in future courses and necessary for success in your future career. The full AI policy for this course is available on Canvas. Additionally, your instructor will be happy to discuss effective strategies for AI use with you throughout the semester.
+    </p>
+  </subsection>
+
+  <subsection>
+    <title>Exams</title>
+    <p>
+      Three in-class exams covering lecture material will be given during the semester in addition to a lab practical exam that allows you to demonstrate your ability to build a circuit and to set up equipment for testing. 
+    </p>
+  </subsection>
+
+  <subsection>
+    <title>Late policy and makeup policy</title>
+    <p>
+      Late work will be accepted for homework assignments but will have the grade reduced. The policies are as follows:
+    </p>
+    <ul>
+      <li>
+        <p>
+          Homework and laboratory assignments will have their grades reduced by 7% per day, with the penalty maxing out at a 50% reduction for the second week late. No submission will be accepted once it is more than two weeks late. 
+        </p>
+      </li>
+      <li>
+        <p>
+          Make-up exams will not be given under ordinary circumstances. In extraordinary situations, or in the case of school-sanctioned activities, I may allow a student to take the exam early. Vacations/travel are NOT valid excuses for missing an exam.
+        </p>
+      </li>
+    </ul>
+  </subsection>
+
+  <subsection>
+    <title>Attendance policy</title>
+    <p>
+      Attendance is required for lectures, laboratories, and exams. If you do miss a class it is your responsibility to find out what was covered and whether any important announcements were made. . The laboratory portion of the course has the following additional requirements:
+      <ul>
+        <li>
+          <p>
+            All labs must be completed to earn a passing grade in this course.
+          </p>
+        </li>
+        <li>
+          <p>
+            If you are late to a lab session, your grade for that lab will be reduced by 1% for each minute late.
+          </p>
+        </li>
+        <li>
+          <p>
+            You must remain working in the laboratory for the full scheduled lab time or until your work (including data analysis) is complete.
+          </p>
+        </li>
+      </ul>
+      The above guidelines may be negotiable in the event of extraordinary circumstances or sickness.
+    </p>
+  </subsection>
+
+  <subsection>
+    <title>Academic dishonesty</title>
+    <p>
+      You are required to adhere to the Washington College Honor Code which states: 
+    </p>
+    <blockquote>
+      <p>
+        “We at Washington College strive to maintain an environment in which learning and growth flourish through individuals' endeavors and honest intellectual exchanges both in and out of the classroom. To maintain such an environment, each member of the community pledges to respect the ideas, well being, and property of others. Thus, each member of the Washington College community abides by an Honor Code.”
+      </p>
+    </blockquote>
+    <p>
+      Academic dishonesty consists of misrepresentation by deception or by other fraudulent means and can result in serious consequences, e.g. the grade of zero on an assignment, loss of credit with a notation on the transcript, and/or suspension or expulsion from the college. For more information on the various kind of academic dishonesty please refer to the discussions of academic integrity and the Honor Code located online and in the Washington College Course Catalog. 
+    </p>
+    <p>
+      The following illustrates just a few common types of academic dishonesty, though there are others not included on this list.
+    </p>
+    <ul>
+      <li>
+        <p>
+          plagiarism, e.g. the submission of work that is not one's own or for which credit has been obtained;
+        </p>
+      </li>
+      <li>
+        <p>
+          improper collaboration in group work; 
+        </p>
+      </li>
+      <li>
+        <p>
+          copying or using unauthorized aids in quizzes and examinations;
+        </p>
+      </li>
+      <li>
+        <p>
+          improper usage of AI tools.
+        </p>
+      </li>
+    </ul>
+    <p>
+      In the event a student is found to be guilty of cheating or plagiarism in a particular homework assignment or an exam that particular work will not be accepted, a further penalty may be applied to the overall course grade, and a report will be filed with the Honor Board. 
+    </p>
+
+    <p>
+      <alert>It is your responsibility to ensure that you know, understand, and follow the Honor Code. Lack of intent or knowledge is NOT a valid excuse. If at any time you are unsure of whether you are violating the Honor Code, it is your responsibility to contact the instructor or a member of the Honor Board for guidance before turning in an assignment.</alert>
+    </p>
+    <p>
+      If you are in need of clarification about any aspect of the Honor Code, you are encouraged to consult with me, another faculty member, or a member of the Honor Board.
+    </p>
+  </subsection>
+
+  <subsection>
+    <title>Classroom behavior</title>
+    <p>
+      When attending class, please act in a manner that maintains a positive learning environment. Avoid behavior that may be distracting to your classmates or to me. In the event that it should be necessary to arrive late or leave early, please do so with a minimum of commotion. At times during the course, you may need to talk to your neighbor to check a fact or clarify a point. Lengthy discussions, however, are to be avoided. If you find yourself involved in more than a brief exchange, you should consider raising your hand and asking me to clarify the point. Chances are that you are not the only one feeling confused.
+    </p>
+  </subsection>
+
+  <subsection>
+    <title>Laboratory rules and conduct</title>
+    <p>
+      You must act in a responsible manner while in the laboratory to avoid damaging equipment or hurting yourself or others. In general, use common sense and be aware of what is happening around you. The primary dangers in this course are electrical shock and burns. There are several rules enforced in the laboratory regardless of the experiment being conducted:
+      <ul>
+        <li>
+          <p>
+            Food and drink are not allowed in the lab classroom.
+          </p>
+        </li>
+        <li>
+          <p>
+            You must clean your lab stations before leaving lab. If the lab station is not organized when you leave, your grade will be docked for that given experiment.
+          </p>
+        </li>
+        <li>
+          <p>
+            Do not leave equipment on and unattended.
+          </p>
+        </li>
+      </ul>
+      Further safety information and guidelines will be provided in class and on the course webpage.
+    </p>
+    
+  </subsection>
+
+  <subsection>
+    <title>Notebook computers and other electronic devicees</title>
+    <p>
+      You may use your laptop for note-taking during lecture but game-playing is prohibited during classes. Cell phones, pagers, and other such devices should be turned off or put into silent mode. You will need to use a calculator during some exams, quizzes problem solving sessions and labs. <alert>You will not be permitted to use the calculator on your cell phone during an exam or quiz. Use of unauthorized materials will result in a zero on the quiz or exam.</alert>
+    </p>
+  </subsection>
+
+  <subsection>
+    <title>Learning differences</title>
+    <p>
+      Students who are in need of special accommodations because of a documented learning disability or physical disability should see the Director of the Office of Academic Skills (2nd Floor, Miller Library). Once approved, the accommodation plan will be developed. It is the student’s responsibility to share the accommodation plan with the instructor of the course prior to the due date for the assignment/exam.
+    </p>
+  </subsection>
+
+  <subsection>
+    <title>Final note</title>
+    <p>
+      I reserve the right to amend policies laid forth in this syllabus if the need arises.
+    </p>
+  </subsection>
+
+</section>

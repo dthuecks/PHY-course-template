@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- This is the main course file for ... . It is used to generate all the public facing course materials so those can be hosted online.  -->
+<pretext xmlns:xi="http://www.w3.org/2001/XInclude">
+  <!-- Include common macros etc: -->
+  <xi:include href="./docinfo.ptx" />
+  <!-- By creating a PreTeXt "book" for the course, we can split components into "chapters" -->
+  <book>
+    <title>General Physics I</title>
+    <subtitle>PHY 111 (Fall 2026)</subtitle>
+
+    <!-- Optional: include frontmatter with author info and date -->
+    <xi:include href="./frontmatter.ptx" />
+
+    <chapter xml:id="course-documents">
+      <title>Course Documents</title>
+
+      <xi:include href="./syllabus/syllabus.ptx" />
+      <xi:include href="./syllabus/schedule-daily.ptx" />
+      <xi:include href="./syllabus/ai-policy.ptx" />
+    </chapter>
+
+    <chapter xml:id="homework">
+      <title>Homework</title>
+      
+      <!-- Include homework files -->
+      <!--<xi:include href="./homework/homework-01.ptx"/>-->
+
+    </chapter>
+
+    <chapter xml:id="exams" component="instructor">
+      <title>Exams</title>
+
+      <!--<xi:include href="./exams/exam1.ptx"/>--> 
+
+    </chapter>
+
+    </book>
+  </pretext>

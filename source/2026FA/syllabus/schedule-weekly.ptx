@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<section xml:id="schedule" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Tentative Schedule</title>
+    <tabular halign="center">
+      <col/> <col/> <col halign="left"/>
+      <row top="major" bottom="major" header="yes">
+        <cell><line>Week</line><line>of</line></cell> 
+        <cell><line>McIntyre</line> <line>Chapter</line></cell> 
+        <cell>Topics</cell>
+      </row>
+      <row bottom="major">
+        <cell>Jan 19</cell> 
+        <cell>1</cell> 
+        <cell>Stern-Gerlach experiment, quantum state vectors, bra-ket notation</cell>
+      </row>
+      <row bottom="major">
+        <cell>Jan 26</cell> 
+        <cell>2</cell> 
+        <cell>Matrix notation, general quantum systems</cell>
+      </row>
+      <row bottom="major">
+        <cell> Feb 02 </cell> 
+        <cell> 2 </cell> 
+        <cell> Operators, measurement, commuting observables </cell>
+      </row>
+      <row bottom="major">
+        <cell> Feb 09 </cell> 
+        <cell> 2 </cell> 
+        <cell> Uncertainty Principle, S2 Operator, Spin-1 system </cell>
+      </row>
+      <row bottom="major">
+        <cell> Feb 16 </cell> 
+        <cell> 3 </cell> 
+        <cell> Schrödinger equation, time evolution </cell>
+      </row>
+      <row bottom="major">
+        <cell> Feb 23 </cell> 
+        <cell> 3 </cell> 
+        <cell> Spin precession, neutrino oscillations, magnetic resonance </cell>
+      </row>
+      <row bottom="major">
+        <cell> Mar 02 </cell> 
+        <cell> 4 </cell> 
+        <cell> EPR Paradox, Bell’s inequalities, Schrödinger’s cat </cell>
+      </row>
+      <row bottom="major">
+        <cell> Mar 09 </cell> 
+        <cell>  </cell> 
+        <cell halign="center"> <alert>SPRING BREAK</alert> </cell>
+      </row>
+      <row bottom="major">
+        <cell> Mar 16 </cell> 
+        <cell> 5 </cell> 
+        <cell> Energy eigenvalue equation, wave function </cell>
+      </row>
+      <row bottom="major">
+        <cell> Mar 23 </cell> 
+        <cell> 5 </cell> 
+        <cell> One-dimensional potentials, finite well, infinite well </cell>
+      </row>
+      <row bottom="major">
+        <cell> Mar 30 </cell> 
+        <cell> 6 </cell> 
+        <cell> Free particle, wave packets, momentum space </cell>
+      </row>
+      <row bottom="major">
+        <cell> Apr 06 </cell> 
+        <cell> 6 </cell> 
+        <cell> Uncertainty principle, barriers </cell>
+      </row>
+      <row bottom="major">
+        <cell> Apr 13 </cell> 
+        <cell> 7 </cell> 
+        <cell> Three-dimensional energy eigenvalue equation, separation of variables </cell>
+      </row>
+      <row bottom="major">
+        <cell> Apr 20 </cell> 
+        <cell> 7 </cell> 
+        <cell> Angular Momentum, Motion on a ring and sphere, spherical harmonics </cell>
+      </row>
+      <row bottom="major">
+        <cell> Apr 27 </cell> 
+        <cell> 8 </cell> 
+        <cell> Hydrogen atom, radial equation, energy eigenvalues </cell>
+      </row>
+    </tabular>
+</section>

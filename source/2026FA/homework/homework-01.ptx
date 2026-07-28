@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="homework-01" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Homework 01</title>
+  <introduction>
+    <p>
+      Coverage: circuit schematics, Ohm's law, Kirchhoff's laws, series and parallel resistors
+    </p>
+  </introduction>
+
+  <!-- Problem 1 -->
+  <exercise>
+    <statement>
+      <p>
+        For the circuit in <xref ref="fig-dc-homework-a1"/>, calculate the voltage at points A, B, and C if (a) A is the common, (b) B is the common, and (c) C is the common. 
+      </p>
+    </statement>
+  </exercise>
+  <figure xml:id="fig-dc-homework-a1">
+    <caption></caption>
+    <image width="40%">
+    <latex-image>
+        <xi:include parse="text" href="figures/fig-dc-homework-a1.tex" />
+    </latex-image>
+    </image>
+  </figure>
+  
+</worksheet>

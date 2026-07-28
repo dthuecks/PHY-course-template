@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<section xml:id="schedule" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Tentative Schedule</title>
+    <tabular halign="center" row-headers="yes">
+      <row bottom="major" header="yes">
+        <cell right="major">Week of</cell> 
+        <cell>Monday</cell> 
+        <cell>Wednesday</cell>
+        <cell right="major">Friday</cell>
+        <cell>Lab Session</cell>
+      </row>
+      
+      <row bottom="minor">
+        <cell right="major">Aug 24</cell> 
+        <cell>Course Intro</cell> 
+        <cell>C1: Model Building</cell>
+        <cell right="major">C1</cell>
+        <cell>Review: Trig</cell>
+      </row>
+
+      <row bottom="minor">
+        <cell right="major">Aug 31</cell> 
+        <cell>C2: Particles and Interactions</cell> 
+        <cell>C2</cell>
+        <cell right="major">C3: Vectors</cell>
+        <cell>LAB: 1D Motion</cell>
+      </row>
+
+      <row bottom="minor">
+        <cell right="major">Sep 7</cell> 
+        <cell><line><alert>NO CLASS</alert></line><line>Labor Day</line></cell> 
+        <cell>C3</cell>
+        <cell right="major">C4: Systems and Frames</cell>
+        <cell><alert>NO LAB</alert></cell>
+      </row>
+
+      <row bottom="minor">
+        <cell right="major">Sep 14</cell> 
+        <cell>C5: Conservation of Momentum</cell> 
+        <cell>C5</cell>
+        <cell right="major">C6: Conservation of Angular Momentum</cell>
+        <cell>LAB: Conservation of Momentum</cell>
+      </row>
+
+      <row bottom="minor">
+        <cell right="major">Sep 21</cell> 
+        <cell>C6</cell> 
+        <cell>C6</cell>
+        <cell right="major">C8: Conservation of Energy</cell>
+        <cell><line><alert>EXAM #1</alert></line><line>(Covers C1-C5)</line></cell>
+      </row>
+
+      <row bottom="minor">
+        <cell right="major">Sep 28</cell> 
+        <cell>C8</cell> 
+        <cell>C8</cell>
+        <cell right="major">C9: Potential Energy Graphs</cell>
+        <cell>LAB: Angular Momentum</cell>
+      </row>
+
+      <row bottom="minor">
+        <cell right="major">Oct 5</cell> 
+        <cell>C10:Work</cell> 
+        <cell>C10</cell>
+        <cell right="major"><line><alert>NO CLASS</alert></line><line>Fall Break</line></cell>
+        <cell>LAB: Conservation of Energy</cell>
+      </row>
+
+      <row bottom="minor">
+        <cell right="major">Oct 12</cell> 
+        <cell>C11: Rotational Energy</cell> 
+        <cell>C11</cell>
+        <cell right="major">C12: Thermal energy</cell>
+        <cell>LAB: Rotational Energy</cell>
+      </row>
+
+      <row bottom="minor">
+        <cell right="major">Oct 19</cell> 
+        <cell>C12</cell> 
+        <cell>C13: Other Energy Forms</cell>
+        <cell right="major">N1: Newton's Laws</cell>
+        <cell>LAB: Calorimetry</cell>
+      </row>
+
+      <row bottom="minor">
+        <cell right="major">Oct 26</cell> 
+        <cell>N2: Forces from Motion</cell> 
+        <cell><line><alert>NO CLASS</alert></line><line>Advising Day</line></cell>
+        <cell right="major">N2</cell>
+        <cell><line><alert>EXAM #2</alert></line><line>(Covers C8-C13)</line></cell>
+      </row>
+
+      <row bottom="minor">
+        <cell right="major">Nov 2</cell> 
+        <cell>N3: Motion from Forces</cell> 
+        <cell>N3</cell>
+        <cell right="major">N4: Statics</cell>
+        <cell>SIM: Free-Fall Acceleration</cell>
+      </row>
+
+      <row bottom="minor">
+        <cell right="major">Nov 9</cell> 
+        <cell>N4</cell> 
+        <cell>N5: Linearly-Constrained Motion</cell>
+        <cell right="major">N6: Coupled Objects</cell>
+        <cell>SIM: Projectile Motion</cell>
+      </row>
+
+      <row bottom="minor">
+        <cell right="major">Nov 16</cell> 
+        <cell>N6</cell> 
+        <cell>N7: Circularly-Constrained Motion</cell>
+        <cell right="major">N7</cell>
+        <cell><line><alert>EXAM #3</alert></line><line>(Covers N1-N5)</line></cell>
+      </row>
+
+      <row bottom="minor">
+        <cell right="major">Nov 23</cell> 
+        <cell>N9: Projectile Motion</cell> 
+        <cell><line><alert>NO CLASS</alert></line><line>Thanksgiving</line></cell>
+        <cell right="major"><line><alert>NO CLASS</alert></line><line>Thanksgiving</line></cell>
+        <cell><alert>NO LAB</alert></cell>
+      </row>
+
+      <row bottom="minor">
+        <cell right="major">Nov 30</cell> 
+        <cell>N10: Oscillatory Motion</cell> 
+        <cell>N10</cell>
+        <cell right="major">N10</cell>
+        <cell>SIM: Orbital Motion</cell>
+      </row>
+
+      <row bottom="minor">
+        <cell right="major">Dec 7</cell> 
+        <cell colspan="3" right="major"><alert>EXAM #4</alert> (Covers N6-N10)</cell>
+        <cell><alert>NO LAB</alert></cell> 
+      </row>
+      
+      
+    </tabular>
+</section>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- This frontmatter division will contain all content before the -->
+<!-- first chapter. Fill in and comment/uncomment to see how this -->
+<!-- works. -->
+
+<frontmatter xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="frontmatter">
+  <bibinfo>
+    <author>
+      <personname>Derek Thuecks</personname>
+      <department>Department of Physics</department>
+      <institution>Washington College</institution>
+    </author>
+    <date>
+      Last Updated: <today />
+    </date>
+
+    <website>
+      <url href="https://dthuecks.github.io/" visual="https://dthuecks.github.io/">Thuecks homepage</url>
+    </website>
+
+  </bibinfo>
+
+  <!-- This displays the title page information -->
+  <titlepage>
+    <titlepage-items/>
+  </titlepage>
+
+  <colophon xml:id="front-colophon">
+    <colophon-items/>
+  </colophon>
+
+</frontmatter>
+
